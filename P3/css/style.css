@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Lexend', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1f2933;
+  background-color: #f5f7fa;
+}
+
+.site-header {
+  padding: 1rem;
+  background-color: #243b53;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+main {
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: #243b53;
+}
+
+h2 {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.125rem;
+  color: #243b53;
+}
+
+.demo {
+  display: flex;
+  width: 20rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background-color: #f0f4f8;
+}
+
+.demo li {
+  width: 5rem;
+  height: 3rem;
+  border: 1px solid #243b53;
+  background-color: #d9e2ec;
+  text-align: center;
+}
+
+.demo-j1 {
+  justify-content: space-between;
+}
+
+.demo-j2 {
+  justify-content: space-around;
+}
+
+.demo-j3 {
+  justify-content: space-evenly;
+}
+
+.demo-a1 {
+  height: 6rem;
+  align-items: center;
+}
+
+.demo-a2 {
+  height: 6rem;
+}
+
+.demo-g1 .grow {
+  flex-grow: 1;
+}
+
+.demo-g2 li {
+  flex: 1;
+}
+
+.demo-g3 {
+  width: 12.5rem;
+}
+
+.demo-g4 {
+  width: 12.5rem;
+}
+
+.demo-g4 .keep {
+  flex-shrink: 0;
+}
+
+.demo-c1 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: space-between;
+  width: 10rem;
+  height: 12rem;
+}
+
+.site-footer {
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: #1f2933;
+  background-color: #d9e2ec;
+}
+
+.site-footer p {
+  margin: 0;
+}
